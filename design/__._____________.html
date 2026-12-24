@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صيانة مجدولة — مساعد الكتاب</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c2b549797adcbd6d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#054239',
+        'deep-forest': '#002623',
+        'secondary-green': '#428177',
+        'muted-gold': '#B9A779',
+        'dark-gold': '#988561',
+        'warm-neutral': '#EDEBE0',
+        'main-background': '#FFFFFF',
+        'primary-text': '#161616',
+        'secondary-text': '#3D3A3B',
+        'light-primary': '#054239',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE4E1',
+        'light-on-primary-container': '#002623',
+        'light-secondary': '#428177',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EDEBE0',
+        'light-on-secondary-container': '#161616',
+        'light-tertiary': '#988561',
+        'light-on-tertiary': '#202020',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-container-low': '#FAF9F5',
+        'light-surface-container': '#EDEBE0',
+        'light-surface-container-high': '#E5E3D8',
+        'light-on-surface-variant': '#3D3A3B',
+        'light-outline': '#78776E',
+        'light-outline-variant': '#C8C7BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#81B5A9',
+        'dark-on-primary': '#002623',
+        'dark-primary-container': '#184F46',
+        'dark-on-primary-container': '#C5FCEE',
+        'dark-secondary': '#B9A779',
+        'dark-on-secondary': '#241A00',
+        'dark-secondary-container': '#3B2F0C',
+        'dark-on-secondary-container': '#F5E1AF',
+        'dark-tertiary': '#B9A779',
+        'dark-on-tertiary': '#241A00',
+        'dark-background': '#0B1614',
+        'dark-on-background': '#FAF9F5',
+        'dark-surface': '#0F1E1B',
+        'dark-on-surface': '#FAF9F5',
+        'dark-surface-container-low': '#002623',
+        'dark-surface-container': '#142925',
+        'dark-surface-container-high': '#1B3530',
+        'dark-on-surface-variant': '#C8C7BC',
+        'dark-outline': '#707976',
+        'dark-outline-variant': '#2A3230',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Noto Sans Arabic"', 'sans-serif'],
+        'label': ['"Noto Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    .animate-fade-up { animation: fadeSlideUp 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .animate-delay-1 { animation-delay: 80ms; }
+    .animate-delay-2 { animation-delay: 160ms; }
+    .animate-float { animation: floatSlow 3.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .animate-fade-up, .animate-float { animation: none !important; } }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto flex flex-col justify-between bg-light-background">
+
+    <!-- Minimal Header -->
+    <header class="flex items-center justify-between px-page-margin h-14 border-b border-light-outline-variant/70 bg-light-background">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="العودة إلى مدرستي" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change active:scale-95">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_forward</span>
+        </button>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">مساعد الكتاب</span>
+      </div>
+    </header>
+
+    <!-- Dedicated Maintenance State -->
+    <main class="flex-1 flex flex-col items-center justify-center px-page-margin text-center gap-gutter-lg">
+      <div class="animate-fade-up w-40 h-40 bg-light-background flex items-center justify-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtVZjRJhXItL0A2hiJMSB8QzB5C_VpIle0FFAIv-xlLtUtqp7XWraHb_GwrC6rxSEz2pDgPtdFH-VW8TgJ0ZwRnFvvMMVptAWBuDSgxh4EhY-Wl5OT23herkX2drpm8Oj__bf_5Htwqkiz0QbPzEb7HyaeMhsZS0_fFY8e6Zq4YEfgH_B0dwrPKg0-8vSp6sSIsq7HvwSduecI82Ub5cQuXXHsUgE-FDMqJu0kBwVnVB_1pn8RG4lK55s" alt="نعمل على تحسين تجربتك" class="w-full h-full object-contain animate-float" data-stitch-original-src="f0adc63561599903===../../uploads/maintenance-341e5d.gif">
+      </div>
+
+      <div class="animate-fade-up animate-delay-1 flex flex-col items-center gap-gutter-sm max-w-[300px]">
+        <span data-design-text-token="label-md" class="font-label text-label-md bg-light-surface-container-low border border-light-outline-variant text-light-primary px-gutter-md py-gutter-xs rounded-full shadow-sm">صيانة مجدولة</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+          نعمل على تحسين تجربتك
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          المساعد غير متاح مؤقتاً، سنعود قريباً.
+        </p>
+      </div>
+
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="animate-fade-up animate-delay-2 inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-low text-light-on-secondary-container border border-light-outline-variant px-gutter-lg py-gutter-sm min-h-[44px] rounded-md font-label text-label-lg shadow-sm hover:bg-light-surface-container transition-all duration-state-change active:scale-[0.98]">
+        <span data-design-text-token="label-lg">العودة إلى مدرستي</span>
+      </button>
+    </main>
+
+    <div class="h-8"></div>
+  </div>
+
+
+</body></html>

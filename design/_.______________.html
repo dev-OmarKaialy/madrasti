@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سجل المحادثات — مساعد الكتاب</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c2b549797adcbd6d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#054239',
+        'deep-forest': '#002623',
+        'secondary-green': '#428177',
+        'muted-gold': '#B9A779',
+        'dark-gold': '#988561',
+        'warm-neutral': '#EDEBE0',
+        'main-background': '#FFFFFF',
+        'primary-text': '#161616',
+        'secondary-text': '#3D3A3B',
+        'light-primary': '#054239',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE4E1',
+        'light-on-primary-container': '#002623',
+        'light-secondary': '#428177',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EDEBE0',
+        'light-on-secondary-container': '#161616',
+        'light-tertiary': '#988561',
+        'light-on-tertiary': '#202020',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#161616',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#161616',
+        'light-surface-container-low': '#FAF9F5',
+        'light-surface-container': '#EDEBE0',
+        'light-surface-container-high': '#E5E3D8',
+        'light-on-surface-variant': '#3D3A3B',
+        'light-outline': '#78776E',
+        'light-outline-variant': '#C8C7BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#81B5A9',
+        'dark-on-primary': '#002623',
+        'dark-primary-container': '#184F46',
+        'dark-on-primary-container': '#C5FCEE',
+        'dark-secondary': '#B9A779',
+        'dark-on-secondary': '#241A00',
+        'dark-secondary-container': '#3B2F0C',
+        'dark-on-secondary-container': '#F5E1AF',
+        'dark-tertiary': '#B9A779',
+        'dark-on-tertiary': '#241A00',
+        'dark-background': '#0B1614',
+        'dark-on-background': '#FAF9F5',
+        'dark-surface': '#0F1E1B',
+        'dark-on-surface': '#FAF9F5',
+        'dark-surface-container-low': '#002623',
+        'dark-surface-container': '#142925',
+        'dark-surface-container-high': '#1B3530',
+        'dark-on-surface-variant': '#C8C7BC',
+        'dark-outline': '#707976',
+        'dark-outline-variant': '#2A3230',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Noto Sans Arabic"', 'sans-serif'],
+        'label': ['"Noto Sans Arabic"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes fadeSlideUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeSlideUp 300ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .animate-delay-1 { animation-delay: 70ms; }
+    .animate-delay-2 { animation-delay: 140ms; }
+    @media (prefers-reduced-motion: reduce) { .animate-fade-up { animation: none !important; } }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto flex flex-col bg-light-background">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between px-page-margin h-14 border-b border-light-outline-variant/70 bg-light-surface">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="رجوع" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change active:scale-95">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_forward</span>
+        </button>
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">سجل المحادثات</h1>
+      </div>
+
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs min-h-[36px] rounded-md font-label text-label-md shadow-sm hover:bg-deep-forest transition-all duration-state-change active:scale-[0.98]">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md">محادثة جديدة</span>
+      </button>
+    </header>
+
+    <!-- Search Bar + Grouped Conversations -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Search -->
+      <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="with-icon" class="animate-fade-up flex items-center gap-gutter-sm bg-light-surface border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm shadow-sm focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary transition-all duration-state-change">
+        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input type="search" placeholder="ابحث في المحادثات السابقة..." class="flex-1 border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </label>
+
+      <!-- Today -->
+      <section class="animate-fade-up animate-delay-1 flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">اليوم</h2>
+
+        <article data-component-id="card-conversation" data-component-type="card" data-component-variant="elevated" class="flex items-start justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface border border-light-outline-variant shadow-sm hover:border-light-primary/50 hover:bg-light-surface-container-low transition-all duration-state-change">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ملخص قوانين نيوتن الثلاثة</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary px-gutter-sm py-0.5 rounded DEFAULT">الفيزياء والكيمياء</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">منذ ساعة</span>
+            </div>
+          </div>
+          <button type="button" aria-label="خيارات المحادثة" class="text-light-on-surface-variant hover:text-light-on-surface p-gutter-xs rounded-full transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <article data-component-id="card-conversation" data-component-type="card" data-component-variant="elevated" class="flex items-start justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface border border-light-outline-variant shadow-sm hover:border-light-primary/50 hover:bg-light-surface-container-low transition-all duration-state-change">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">حل معادلات الدرجة الثانية</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary px-gutter-sm py-0.5 rounded DEFAULT">الرياضيات</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">منذ ٣ ساعات</span>
+            </div>
+          </div>
+          <button type="button" aria-label="خيارات المحادثة" class="text-light-on-surface-variant hover:text-light-on-surface p-gutter-xs rounded-full transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+      </section>
+
+      <!-- Yesterday -->
+      <section class="animate-fade-up animate-delay-2 flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">أمس</h2>
+
+        <article data-component-id="card-conversation" data-component-type="card" data-component-variant="elevated" class="flex items-start justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface border border-light-outline-variant shadow-sm hover:border-light-primary/50 hover:bg-light-surface-container-low transition-all duration-state-change">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">إعراب الجملة الاسمية ونواسخها</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary px-gutter-sm py-0.5 rounded DEFAULT">اللغة العربية</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">أمس، ٤:١٥ م</span>
+            </div>
+          </div>
+          <button type="button" aria-label="خيارات المحادثة" class="text-light-on-surface-variant hover:text-light-on-surface p-gutter-xs rounded-full transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+
+        <article data-component-id="card-conversation" data-component-type="card" data-component-variant="elevated" class="flex items-start justify-between gap-gutter-sm p-gutter-md rounded-md bg-light-surface border border-light-outline-variant shadow-sm hover:border-light-primary/50 hover:bg-light-surface-container-low transition-all duration-state-change">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">تركيب الخلية النباتية والحيوانية</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-low border border-light-outline-variant/60 text-light-primary px-gutter-sm py-0.5 rounded DEFAULT">علم الأحياء</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">أمس، ١١:٣٠ ص</span>
+            </div>
+          </div>
+          <button type="button" aria-label="خيارات المحادثة" class="text-light-on-surface-variant hover:text-light-on-surface p-gutter-xs rounded-full transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "مساعد الكتاب — منصة مدرستي",
+  "description": "مساعد دراسي ذكي للكتب المدرسية مع إجابات موثّقة بأرقام الصفحات وعارض مرجعي مدمج.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
